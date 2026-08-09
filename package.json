@@ -1,0 +1,16 @@
+{
+  "name": "test-target-project",
+  "version": "0.1.0",
+  "description": "Deliberately imperfect fixture project for exercising OrchestrAI's agents end to end — not a real application.",
+  "scripts": {
+    "test": "bun test"
+  },
+  "dependencies": {
+    "zod": "^3.23.8",
+    "chalk": "*",
+    "dayjs": "latest"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
